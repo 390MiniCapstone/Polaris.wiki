@@ -15,5 +15,5 @@ https://youtu.be/m8pKKrUxQlk
 ### User 6
 https://drive.google.com/file/d/18C-DQgx_aKkKMpJbSgld76PCJYXfVd7O/view?usp=sharing
 ### User 7
-https://drive.google.com/file/d/1zLhrSbsBi65RIbba3g4xYJxNNrKq_hs9/view?usp=drive_link
+https://drive.google.com/file/d/1zLhrSbsBi65RIbba3g4xYJxNNrKq_hs9/view?usp=sharing
 ## Round 2
