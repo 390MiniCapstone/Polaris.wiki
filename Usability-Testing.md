@@ -13,7 +13,7 @@ https://youtu.be/nsAUw8AkF2o
 ### User 5
 https://youtu.be/m8pKKrUxQlk
 ### User 6
-https://drive.google.com/file/d/18C-DQgx_aKkKMpJbSgld76PCJYXfVd7O/view?usp=sharing
+https://liveconcordia-my.sharepoint.com/:v:/g/personal/j_sreng_live_concordia_ca/EaHAGbxxwzBPoD-55VeVRTwB0KZhBEtc94BLOKSIlu56Cw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Cw4UMr
 ### User 7
 https://drive.google.com/file/d/1xifm8kidmFV2Fsav04pzmpzO7iKDDZWX/view?usp=sharing
 ### User 8
