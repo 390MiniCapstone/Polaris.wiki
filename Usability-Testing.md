@@ -28,14 +28,8 @@ https://liveconcordia-my.sharepoint.com/:v:/g/personal/j_sreng_live_concordia_ca
 https://liveconcordia-my.sharepoint.com/:v:/g/personal/j_sreng_live_concordia_ca/Ed18gOU0uhxIpmXDkicvDLoBlM4vaHeawKCDFOhuqOtsQg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=UBNxX3
 ## Round 2
 ### User 1
-https://youtu.be/TkcYU6N4t9I
-### User 2
-https://youtu.be/Ox3ekefOwHs
-### User 3
-https://youtu.be/0K2si3dK9oI
-### User 4
-https://youtu.be/ITfRi0WQ_hg
-### User 5
-https://youtu.be/rAtENpUnSps
-### User 6
 https://youtu.be/dIw4arUz1RI
+### User 2
+https://youtu.be/WzeQ9AcGKZw
+### User 3
+https://youtu.be/LxFAzUUqPpQ
